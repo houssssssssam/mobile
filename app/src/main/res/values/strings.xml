@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HybridFit</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_workouts">Séances</string>
+    <string name="nav_library">Exercices</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Actions -->
+    <string name="action_new_workout">Nouvelle séance</string>
+    <string name="action_see_all">Voir tout</string>
+    <string name="action_save">Enregistrer la séance</string>
+    <string name="action_save_profile">Enregistrer le profil</string>
+    <string name="action_add">Ajouter</string>
+    <string name="action_add_to_workout">Ajouter à une séance</string>
+    <string name="action_remove">Retirer</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_share">Partager</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_reminder">Rappel</string>
+
+    <!-- Types et activités -->
+    <string name="type_strength">Strength</string>
+    <string name="type_endurance">Endurance</string>
+    <string name="type_hybrid">Hybrid</string>
+    <string name="activity_run">Course</string>
+    <string name="activity_bike">Vélo</string>
+    <string name="activity_swim">Natation</string>
+    <string name="activity_row">Rameur</string>
+    <string name="activity_other">Autre</string>
+
+    <!-- Filtres -->
+    <string name="filter_all">Toutes</string>
+    <string name="period_week">Cette semaine</string>
+    <string name="period_month">Ce mois</string>
+    <string name="period_all">Tout</string>
+    <string name="period_4_weeks">4 semaines</string>
+    <string name="period_12_weeks">12 semaines</string>
+
+    <!-- Accueil -->
+    <string name="home_greeting">Salut %1$s</string>
+    <string name="home_greeting_default">Bienvenue</string>
+    <string name="home_this_week">Cette semaine</string>
+    <string name="home_sessions_label">séances réalisées</string>
+    <string name="home_compare">Moyenne habituelle : %1$s / semaine</string>
+    <string name="home_compare_none">Continue pour obtenir ta moyenne</string>
+    <string name="home_recent">Séances récentes</string>
+    <string name="home_recent_empty">Aucune séance pour le moment.\nCommence par en ajouter une.</string>
+    <string name="metric_time">Temps</string>
+    <string name="metric_volume">Volume muscu</string>
+    <string name="metric_distance">Distance</string>
+
+    <!-- Liste des séances -->
+    <string name="workouts_count">%1$d séance(s)</string>
+    <string name="workouts_empty_title">Aucune séance</string>
+    <string name="workouts_empty_message">Aucune séance ne correspond à ces filtres.</string>
+
+    <!-- Formulaire -->
+    <string name="form_new_title">Nouvelle séance</string>
+    <string name="form_edit_title">Modifier la séance</string>
+    <string name="form_type">Type de séance</string>
+    <string name="form_title">Titre de la séance *</string>
+    <string name="form_duration">Durée totale *</string>
+    <string name="form_exercises">Exercices</string>
+    <string name="form_exercise_count">%1$d exercice(s)</string>
+    <string name="form_add_exercise">Ajouter un exercice</string>
+    <string name="form_endurance">Endurance</string>
+    <string name="form_distance">Distance</string>
+    <string name="form_endurance_time">Durée effort</string>
+    <string name="form_pace">Allure moyenne : %1$s</string>
+    <string name="form_notes">Notes (facultatif)</string>
+    <string name="form_exercise_name">Exercice</string>
+    <string name="form_sets">Séries</string>
+    <string name="form_reps">Reps</string>
+    <string name="form_weight">Charge (%1$s)</string>
+    <string name="form_weight_hint">Laisser la charge vide pour un exercice au poids du corps.</string>
+    <string name="dialog_add_exercise_title">Ajouter un exercice</string>
+    <string name="error_required">Champ obligatoire</string>
+    <string name="error_range">Valeur hors limites</string>
+    <string name="error_no_exercise">Ajoute au moins un exercice.</string>
+    <string name="error_no_distance">Renseigne la distance ou la durée de l\'effort.</string>
+    <string name="workout_saved">Séance enregistrée</string>
+    <string name="workout_updated">Séance modifiée</string>
+
+    <!-- Détail -->
+    <string name="detail_notes">Notes</string>
+    <string name="detail_volume_total">Volume : %1$s</string>
+    <string name="detail_exercise_line">%1$d × %2$d · %3$s</string>
+    <string name="detail_bodyweight">poids du corps</string>
+    <string name="metric_duration">Durée</string>
+    <string name="metric_exercises">Exercices</string>
+    <string name="metric_pace">Allure</string>
+    <string name="metric_volume_short">Volume</string>
+    <string name="delete_title">Supprimer cette séance ?</string>
+    <string name="delete_message">La séance et ses exercices seront supprimés définitivement.</string>
+    <string name="workout_deleted">Séance supprimée</string>
+    <string name="reminder_set">Rappel programmé le %1$s</string>
+    <string name="reminder_past">Choisis une date dans le futur.</string>
+    <string name="share_chooser">Partager la séance</string>
+
+    <!-- Bibliothèque -->
+    <string name="library_title">Exercices</string>
+    <string name="library_count">Bibliothèque · %1$d exercices</string>
+    <string name="library_search_hint">Rechercher un exercice</string>
+    <string name="library_loading">Chargement des exercices…</string>
+    <string name="library_empty_title">Aucun résultat</string>
+    <string name="library_empty_message">Essaie un autre mot-clé ou une autre catégorie.</string>
+    <string name="exercise_muscles">Muscles sollicités</string>
+    <string name="exercise_equipment">Matériel</string>
+    <string name="exercise_execution">Exécution</string>
+    <string name="exercise_demo">Démonstration</string>
+    <string name="exercise_position_start">Position de départ</string>
+    <string name="exercise_position_end">Position d\'arrivée</string>
+    <string name="exercise_play_pause">Lecture ou pause de la démonstration</string>
+    <string name="exercise_credit">Photos : Free Exercise DB (domaine public)</string>
+
+    <!-- Statistiques -->
+    <string name="stats_title">Statistiques</string>
+    <string name="stats_range">Du %1$s au %2$s</string>
+    <string name="stats_range_all">Tout l\'historique</string>
+    <string name="stats_sessions">Séances</string>
+    <string name="stats_time">Temps total</string>
+    <string name="stats_volume">Volume muscu</string>
+    <string name="stats_distance">Distance totale</string>
+    <string name="stats_pace">Allure moy. course</string>
+    <string name="stats_frequency">Séances / semaine</string>
+    <string name="stats_chart_weeks">Séances par semaine</string>
+    <string name="stats_chart_types">Répartition des types</string>
+    <string name="stats_chart_load">Évolution de la charge</string>
+    <string name="stats_chart_distance">Distance par semaine</string>
+    <string name="stats_best_load">Meilleure charge : %1$s</string>
+    <string name="stats_not_enough">Historique insuffisant : au moins 2 séances sont nécessaires pour une tendance.</string>
+    <string name="stats_records">Meilleures charges</string>
+    <string name="stats_empty_title">Pas encore de statistiques</string>
+    <string name="stats_empty_message">Aucune séance sur cette période.</string>
+    <string name="stats_footer">Indicateurs calculés uniquement à partir des séances saisies.</string>
+    <string name="chart_no_data">Pas de données</string>
+    <string name="legend_type">%1$s · %2$d (%3$d %%)</string>
+
+    <!-- Profil -->
+    <string name="profile_info">Informations</string>
+    <string name="profile_name">Nom ou pseudo</string>
+    <string name="profile_age">Âge</string>
+    <string name="profile_level">Niveau</string>
+    <string name="profile_goal">Objectif</string>
+    <string name="profile_units">Unités</string>
+    <string name="profile_unit_weight">Charges</string>
+    <string name="profile_unit_distance">Distances</string>
+    <string name="profile_reminders">Rappels</string>
+    <string name="profile_daily_reminder">Rappel quotidien d\'entraînement</string>
+    <string name="profile_reminder_time">Tous les jours à %1$s</string>
+    <string name="profile_data">Données</string>
+    <string name="profile_load_demo">Charger les données de démonstration</string>
+    <string name="profile_clear">Effacer toutes les séances</string>
+    <string name="profile_footer">HybridFit 2.0 · Données stockées localement sur l\'appareil</string>
+    <string name="profile_saved">Profil enregistré</string>
+    <string name="profile_default_name">Athlète</string>
+    <string name="profile_subtitle">%1$s · Objectif %2$s</string>
+    <string name="level_beginner">Débutant</string>
+    <string name="level_intermediate">Intermédiaire</string>
+    <string name="level_advanced">Avancé</string>
+    <string name="goal_strength">Force</string>
+    <string name="goal_endurance">Endurance</string>
+    <string name="goal_hybrid">Hybride</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_lb">lb</string>
+    <string name="unit_km">km</string>
+    <string name="unit_mi">mi</string>
+    <string name="demo_title">Charger la démonstration ?</string>
+    <string name="demo_message">8 semaines de séances seront générées. Les séances existantes seront remplacées.</string>
+    <string name="demo_loaded">Données de démonstration chargées</string>
+    <string name="clear_title">Effacer toutes les séances ?</string>
+    <string name="clear_message">Cette action est définitive.</string>
+    <string name="data_cleared">Séances effacées</string>
+    <string name="action_load">Charger</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Rappels d\'entraînement</string>
+    <string name="notif_channel_desc">Rappels de séances programmées.</string>
+    <string name="notif_title">HybridFit</string>
+    <string name="notif_workout_text">C\'est l\'heure de ta séance : %1$s</string>
+    <string name="notif_daily_text">N\'oublie pas ta séance du jour.</string>
+</resources>
